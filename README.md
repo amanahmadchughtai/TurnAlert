@@ -4,6 +4,14 @@ Patients book a token from home, watch the live queue on their phone, get alerte
 
 Software Engineering semester project. Zero-framework Node.js, SQLite, vanilla JavaScript.
 
+| Patient app | Reception desk |
+|---|---|
+| <img src="docs/patient-app.png" alt="Patient app showing a live token" width="230"> | <img src="docs/staff-desk.png" alt="Reception desk with the token board" width="620"> |
+
+*Screenshots show demo data.*
+
+**Team:** [Aman Ahmad Chughtai](https://www.linkedin.com/in/aman-ahmad-chughtai-103a68417/) and [Alishba Abrar](https://www.linkedin.com/in/alishba-abrar-83879b32a/)
+
 ## Run it
 
 Needs **Node.js 22.13 or newer** (uses the built-in `node:sqlite`).
