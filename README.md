@@ -1,5 +1,9 @@
 # TurnAlert: clinic token and live-queue system
 
+[![Tests](https://github.com/amanahmadchughtai/TurnAlert/actions/workflows/tests.yml/badge.svg)](https://github.com/amanahmadchughtai/TurnAlert/actions/workflows/tests.yml)
+![Node.js](https://img.shields.io/badge/Node.js-22-339933)
+![SQLite](https://img.shields.io/badge/SQLite-built--in-003B57)
+
 Patients book a token from home, watch the live queue on their phone, get alerted before their turn (in-app, SMS, WhatsApp, email) and check in by scanning the clinic QR. Walk-ins taken at the desk join the same queue. A missed token is never wasted: it is moved back and its time goes to the next patient.
 
 Software Engineering semester project. Zero-framework Node.js, SQLite, vanilla JavaScript.
